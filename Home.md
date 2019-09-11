@@ -1,1 +1,1 @@
-[Pagina Oficial de Segurança AWS](www.aws.com)
+[Pagina Oficial de Segurança AWS](https://aws.amazon.com/pt/security/)
