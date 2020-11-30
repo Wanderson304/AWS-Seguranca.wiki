@@ -4,4 +4,4 @@
 
 **Outros**
 
-[Criando VPN do ambiente local para a AWS | DESCOMPLICANDO CLOUD #010](https://www.youtube.com/watch?v=Lk0v83aZifo&t=25s) <br>
+[Criando VPN do ambiente local para a AWS | DESCOMPLICANDO CLOUD #010](https://www.youtube.com/watch?v=Lk0v83aZifo&t=25s) - OK<br>
