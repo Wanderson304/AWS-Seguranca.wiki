@@ -1,6 +1,6 @@
 **AWS WAF**
 
-[Doc AWS WAF](https://docs.aws.amazon.com/pt_br/AmazonCloudFront/latest/DeveloperGuide/distribution-web-awswaf.html) <br>
+[Doc AWS WAF](https://docs.aws.amazon.com/waf/index.html) <br>
 
 
 **Outros**
