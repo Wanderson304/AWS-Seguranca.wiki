@@ -2,7 +2,7 @@
 
 [Doc VPN](https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/vpn-connections.html) <br>
 
-[COMO CRIAR UMA VPN GRATUITA PELA AWS - AMAZON CLOUD - RÁPIDA E SEGURA](https://www.youtube.com/watch?v=IsyNtovozVU) <br>
+[COMO CRIAR UMA VPN GRATUITA PELA AWS - AMAZON CLOUD - RÁPIDA E SEGURA](https://www.youtube.com/watch?v=IsyNtovozVU) - OK <br>
 [Como criar servidor PROXY/VPN na Amazon AWS (DE GRAÇA)](https://www.youtube.com/watch?v=9N2N3S2DV84) <br>
 [Como criar sua própria VPN GRÁTIS no Azure com o OPENVPN](https://www.youtube.com/watch?v=5_nsvJw6-s0) <br>
 [AWS Client VPN](https://www.youtube.com/watch?v=4E02MVpBETo) <br>
