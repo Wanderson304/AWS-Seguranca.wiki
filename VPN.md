@@ -42,3 +42,4 @@
 [Removing VPN tunnels, creating partial redundant VPN on FortiGate 6.2 using Link Health Monitors.](https://www.youtube.com/watch?v=h0iAjNopXyQ) <br>
 [037 IPsec Verification Troubleshooting](https://www.youtube.com/watch?v=v-DeG_LOu7c) <br>
 [Implementing and Troubleshooting Site-to-Site VPN](https://www.youtube.com/watch?v=FS2QiueP4uA) <br>
+[Lecture 18: AWS | Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=TqZ2cRX4hys) <br>
