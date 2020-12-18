@@ -20,3 +20,6 @@
 [IPsec Site to site VPN between AWS VPN Gateway & Palo ALto Firewall | Live Practical](https://www.youtube.com/watch?v=s4uTTcmLYLQ) <br>
 [AWS Site to Site VPN Configuration-Theory and Demo-Hindi/Urdu](https://www.youtube.com/watch?v=qGpMQIzGw_w) <br>
 [COMPLETE AWS "OpenVPN+VPC+VPN Client Configuration" On Best Practice By Er. Sandip Dabre](https://www.youtube.com/watch?v=ACpO7qfh_yg) <br>
+[]() <br>
+[]() <br>
+[]() <br>
