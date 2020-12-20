@@ -6,7 +6,7 @@
 [Como criar servidor PROXY/VPN na Amazon AWS (DE GRAÇA)](https://www.youtube.com/watch?v=9N2N3S2DV84) - OK<br>
 [AWS Client VPN](https://www.youtube.com/watch?v=4E02MVpBETo) - OK <br>
 
-[AWS Site To Site VPN - New video with improved steps (Part 1)](https://www.youtube.com/watch?v=5YvcyBecQts) <br>
+[AWS Site To Site VPN - New video with improved steps (Part 1)](https://www.youtube.com/watch?v=5YvcyBecQts) - ...<br>
 [VPN between AWS & Microsoft Azure](https://www.youtube.com/watch?v=qk5tNHcMcro) <br>
 [IPSec VPN between AWS & Azure | Multi Cloud VPN Setup | Cloud to Cloud VPN Setup | AWS-Azure VPN](https://www.youtube.com/watch?v=5567wq4QEls) <br>
 [Azure Lab 16 03 Creating VPN Tunnel between AWS and Azure Cloud Services](https://www.youtube.com/watch?v=DQRkvuusWeI) <br>
