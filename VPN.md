@@ -11,6 +11,7 @@
 [IPSec VPN between AWS & Azure | Multi Cloud VPN Setup | Cloud to Cloud VPN Setup | AWS-Azure VPN](https://www.youtube.com/watch?v=5567wq4QEls) <br>
 [Azure Lab 16 03 Creating VPN Tunnel between AWS and Azure Cloud Services](https://www.youtube.com/watch?v=DQRkvuusWeI) <br>
 [Site-to-Site VPN AWS and Azure](https://www.youtube.com/watch?v=-1yfCEx6ccM) <br>
+[Play Lista VPN AWS](https://www.youtube.com/watch?v=7XgHWcXpvvo&list=PLUGjPVfdlv9KFm2Sr4C86hp1J8LVSm3r_&index=3) <br>
 
 **Outros**
 
