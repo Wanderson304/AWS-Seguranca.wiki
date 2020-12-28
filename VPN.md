@@ -32,3 +32,6 @@
 [AWS - Establish Site-to-Site VPN Connection | Concept | Demo](https://www.youtube.com/watch?v=IFB9O65Lgwk) <br>
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
 [Creating Redundant Site-to-Site VPN Tunnels on FortiGate 6.2](https://www.youtube.com/watch?v=KUxhQaOwQuQ) <br>
+
+[Internet Based VPN Design (Twitch) - 11th April 2020](https://www.youtube.com/watch?v=WeNfjkJyf9s) <br>
+[]() <br>
