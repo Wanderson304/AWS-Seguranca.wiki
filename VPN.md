@@ -33,7 +33,7 @@
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
 [Creating Redundant Site-to-Site VPN Tunnels on FortiGate 6.2](https://www.youtube.com/watch?v=KUxhQaOwQuQ) <br>
 
-** Troubleshooting **
+** Troubleshooting**
 
 [How to Troubleshooting #FortiGate IPSec VPN - Advanced skills](https://www.youtube.com/watch?v=ic2iTx-bDYc) <br>
 [FortiGate VPN Troubleshooting](https://www.youtube.com/watch?v=02OrOjLatV0) <br>
