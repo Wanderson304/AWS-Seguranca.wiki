@@ -9,3 +9,7 @@
 [AWS - Como criar um usuário no IAM](https://www.youtube.com/watch?v=bHow1a9rSDM) <br>
 [IAM - Criando Minha Primeira Política - B04 - Do Bronze ao Mestra na AWS](https://www.youtube.com/watch?v=fsuNoxCNyXw) <br>
 [AWS IAM - Crash Course (Learn IAM in 1 hour!)](https://www.youtube.com/watch?v=WYH8SQW6RJQ) <br>
+
+[Federation to AWS with ADFS](https://www.youtube.com/watch?v=JLsF0auZlZY) <br>
+[How to Integrate Active Directory with AWS Using SAML 2.0 - SSO - Part 1](https://www.youtube.com/watch?v=rUyc2lDeE90&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=4) <br>
+[SAML federation with Microsoft Azure Active Directory | IAM Federation with Azure Active Directory](https://www.youtube.com/watch?v=58kwGBeYAvI&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=11) <br>
