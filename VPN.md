@@ -1,7 +1,8 @@
 **VPN**
 
 [Doc VPN](https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/vpn-connections.html) <br>
-[Doc VPN II](https://docs.aws.amazon.com/vpn/index.html) <br>
+[Doc VPN Site-to-Site](https://docs.aws.amazon.com/vpn/index.html) <br>
+[AWS Client VPN](https://docs.aws.amazon.com/pt_br/vpn/latest/clientvpn-admin/what-is.html) <br>
 
 [COMO CRIAR UMA VPN GRATUITA PELA AWS - AMAZON CLOUD - RÁPIDA E SEGURA](https://www.youtube.com/watch?v=IsyNtovozVU) - OK <br>
 [Como criar servidor PROXY/VPN na Amazon AWS (DE GRAÇA)](https://www.youtube.com/watch?v=9N2N3S2DV84) - OK<br>
