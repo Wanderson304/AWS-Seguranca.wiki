@@ -36,7 +36,9 @@
 [Creating Redundant Site-to-Site VPN Tunnels on FortiGate 6.2](https://www.youtube.com/watch?v=KUxhQaOwQuQ) <br>
 
 [Internet Based VPN Design (Twitch) - 11th April 2020](https://www.youtube.com/watch?v=WeNfjkJyf9s) <br>
-[]() <br>
 
 **Cliente-to-Site**
+
+[Setup AWS Client VPN & Access Private AWS Resources Across VPCs](https://www.youtube.com/watch?v=Bv70DoHDDCY) <br>
+
 
