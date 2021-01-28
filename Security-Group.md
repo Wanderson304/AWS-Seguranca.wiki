@@ -4,7 +4,7 @@
 
 **Outros**
 
-[SECURITY GROUP DA FORMA CORRETA NA AWS](https://www.youtube.com/watch?v=vPnnW0O7-lE) <br>
+[SECURITY GROUP DA FORMA CORRETA NA AWS](https://www.youtube.com/watch?v=vPnnW0O7-lE) - OK <br>
 [AWS Security Groups](https://www.youtube.com/watch?v=1lwaQ9NQw94) <br>
 [What is AWS EC2? | AWS Security Groups | Visual Explanations](https://www.youtube.com/watch?v=ATeu9UEUx6w) <br>
 [4.Tamil-AWS-Live-Class-AWS-SecurityGroups & NACL](https://www.youtube.com/watch?v=O0U6ASkaD4A) <br>
