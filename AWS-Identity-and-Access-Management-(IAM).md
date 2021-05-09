@@ -1,7 +1,7 @@
 **AWS Identity and Access Management (IAM)**
 
 
-[Doc AWS Identity and Access Management](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction.html) - [Parei aqui](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/intro-structure.html)  <br>
+[Doc AWS Identity and Access Management](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction.html) - [Parei aqui](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction_identity-management.html)  <br>
 [Guia do usuário AWS Identity andAccess Management ](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/iam-ug.pdf) <br>
 
 **Outros**
