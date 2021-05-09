@@ -10,6 +10,20 @@
 [Do Bronze ao Mestre na AWS](https://www.youtube.com/watch?v=Qbmc-yK3pBM&list=PL5Es2eKlyJOpQpaFPZRG_WUGkRL2-U0CU) - OK <br>
 [IAM - Criando Minha Primeira Política - B04 - Do Bronze ao Mestra na AWS](https://www.youtube.com/watch?v=fsuNoxCNyXw) - OK <br>
 [AWS IAM - Crash Course (Learn IAM in 1 hour!)](https://www.youtube.com/watch?v=WYH8SQW6RJQ) - ... <br>
+[AWS re:Invent 2018: [REPEAT 1] Become an IAM Policy Master in 60 Minutes or Less (SEC316-R1)](https://www.youtube.com/watch?v=YQsK4MtsELU) <br>
+[AWS Identity and Access Management (IAM) tutorial [Zero to Hero introduction]](https://www.youtube.com/watch?v=KO-EQpC_dAg) <br>
+
+[AWS Identity and access Management Part-1 | IAM Roles and features | AWS IAM Tutorial |AWS Training](https://www.youtube.com/watch?v=o2w5DlccB3A) <br>
+[Identity and access Management Part-2-Hindi/Urdu | AWS IAM Roles and Policies](https://www.youtube.com/watch?v=Z3jVClyYAN0) <br>
+[Identity and access Management Part 3-Hindi/Urdu | AWS Training Videos | AWS IAM Tutorial](https://www.youtube.com/watch?v=AKSMYUaIqKk) <br>
+[Identity and Access Management Part-4 -Hindi/Urdu | AWS IAM Identities | AWS IAM Tutorial](https://www.youtube.com/watch?v=pD1aRAB29hY&t=19s) <br>
+[Identity and Access Management Part-5 Hindi/Urdu | AWS IAM Tutorial | AWS IAM Roles and Policies](https://www.youtube.com/watch?v=xIbtYZGRKCU) <br>
+
+[AWS IAM Lab Part-1 Hindi/Urdu | How to create IAM User in AWS | AWS IAM Tutorial | IAM User](https://www.youtube.com/watch?v=8hZq5byiIvo) <br>
+[AWS IAM Lab Part-2 Hindi/Urdu | How to create IAM Group,Inline Policy and Billing Dashboard](https://www.youtube.com/watch?v=eLjiW6TZMKc) <br>
+[Cross Account access using IAM Role-Hindi/Urdu | AWS IAM Federated User and Role | AWS IAM Tutorial](https://www.youtube.com/watch?v=pIXSdYVGHFI) <br>
+
+
 
 [Federation to AWS with ADFS](https://www.youtube.com/watch?v=JLsF0auZlZY) <br>
 [How to Integrate Active Directory with AWS Using SAML 2.0 - SSO - Part 1](https://www.youtube.com/watch?v=rUyc2lDeE90&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=4) <br>
