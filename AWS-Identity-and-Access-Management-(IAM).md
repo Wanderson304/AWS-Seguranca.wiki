@@ -4,6 +4,9 @@
 [Doc AWS Identity and Access Management](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction.html) - [Parei aqui](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction_identity-management.html)  <br>
 [Guia do usuário AWS Identity andAccess Management ](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/iam-ug.pdf) <br>
 
+[Gerador de Politica](https://awspolicygen.s3.amazonaws.com/policygen.html) <br>
+[Simulador de Politica](https://policysim.aws.amazon.com/home/index.jsp?#) <br>
+
 **Outros**
 
 [AWS - Como criar um usuário no IAM](https://www.youtube.com/watch?v=bHow1a9rSDM) - OK <br>
