@@ -6,6 +6,7 @@
 
 [Gerador de Politica](https://awspolicygen.s3.amazonaws.com/policygen.html) <br>
 [Simulador de Politica](https://policysim.aws.amazon.com/home/index.jsp?#) <br>
+[Web Identity Federation Playground](https://web-identity-federation-playground.s3.amazonaws.com/index.html) <br>
 
 **Outros**
 
