@@ -13,7 +13,7 @@
 [AWS - Como criar um usuário no IAM](https://www.youtube.com/watch?v=bHow1a9rSDM) - OK <br>
 [Do Bronze ao Mestre na AWS](https://www.youtube.com/watch?v=Qbmc-yK3pBM&list=PL5Es2eKlyJOpQpaFPZRG_WUGkRL2-U0CU) - OK <br>
 [IAM - Criando Minha Primeira Política - B04 - Do Bronze ao Mestra na AWS](https://www.youtube.com/watch?v=fsuNoxCNyXw) - OK <br>
-[AWS IAM - Crash Course (Learn IAM in 1 hour!)](https://www.youtube.com/watch?v=WYH8SQW6RJQ) - 20:00 <br>
+[AWS IAM - Crash Course (Learn IAM in 1 hour!)](https://www.youtube.com/watch?v=WYH8SQW6RJQ) - 20:00 (Ensina limitar o acesso por conta)<br>
 [AWS re:Invent 2018: [REPEAT 1] Become an IAM Policy Master in 60 Minutes or Less (SEC316-R1)](https://www.youtube.com/watch?v=YQsK4MtsELU) <br>
 [AWS Identity and Access Management (IAM) tutorial [Zero to Hero introduction]](https://www.youtube.com/watch?v=KO-EQpC_dAg) <br>
 
