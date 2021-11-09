@@ -22,6 +22,7 @@
 [Identity and access Management Part 3-Hindi/Urdu | AWS Training Videos | AWS IAM Tutorial](https://www.youtube.com/watch?v=AKSMYUaIqKk) <br>
 [Identity and Access Management Part-4 -Hindi/Urdu | AWS IAM Identities | AWS IAM Tutorial](https://www.youtube.com/watch?v=pD1aRAB29hY&t=19s) <br>
 [Identity and Access Management Part-5 Hindi/Urdu | AWS IAM Tutorial | AWS IAM Roles and Policies](https://www.youtube.com/watch?v=xIbtYZGRKCU) <br>
+[Learn AWS Identity Management with AWS IAM, SSO & Federation](https://www.udemy.com/course/aws-iam-aws-organizations-aws-sso-aws-directory-service-federation/) <br>
 
 [AWS IAM Lab Part-1 Hindi/Urdu | How to create IAM User in AWS | AWS IAM Tutorial | IAM User](https://www.youtube.com/watch?v=8hZq5byiIvo) <br>
 [AWS IAM Lab Part-2 Hindi/Urdu | How to create IAM Group,Inline Policy and Billing Dashboard](https://www.youtube.com/watch?v=eLjiW6TZMKc) <br>
