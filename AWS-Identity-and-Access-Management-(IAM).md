@@ -12,6 +12,7 @@
 
 **Outros**
 
+[Guia para Criação de Políticas no AWS Identity and Access Management (IAM)](https://medium.com/@habbema/policies-na-iam-aws-ca90badbab7b#:~:text=Entendendo%20Pol%C3%ADticas%20no%20IAM,essas%20a%C3%A7%C3%B5es%20podem%20ser%20aplicadas.) - [[TOP]]<br>
 [AWS - Como criar um usuário no IAM](https://www.youtube.com/watch?v=bHow1a9rSDM) - OK <br>
 [Do Bronze ao Mestre na AWS](https://www.youtube.com/watch?v=Qbmc-yK3pBM&list=PL5Es2eKlyJOpQpaFPZRG_WUGkRL2-U0CU) - OK <br>
 [IAM - Criando Minha Primeira Política - B04 - Do Bronze ao Mestra na AWS](https://www.youtube.com/watch?v=fsuNoxCNyXw) - OK <br>
