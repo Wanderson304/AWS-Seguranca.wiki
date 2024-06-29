@@ -4,7 +4,7 @@
 [Doc AWS Identity and Access Management](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction.html) - [Parei aqui](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction_identity-management.html)  <br>
 [Guia do usuário AWS Identity andAccess Management ](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/iam-ug.pdf) <br>
 [Doc Tipos de política do IAM: Como e quando usá-las](https://aws.amazon.com/pt/blogs/aws-brasil/tipos-de-politica-do-iam-como-e-quando-usa-las/) <br>
-[Doc Exemplos de políticas baseadas em identidade do IAM](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/access_policies_examples.html) <br>
+[Doc Exemplos de políticas baseadas em identidade do IAM](https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/access_policies_examples.html) - [[TOP]]<br>
 
 [Gerador de Politica](https://awspolicygen.s3.amazonaws.com/policygen.html) <br>
 [Simulador de Politica](https://policysim.aws.amazon.com/home/index.jsp?#) <br>
