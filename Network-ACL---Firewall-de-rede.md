@@ -11,6 +11,7 @@
 [AWS VPC - Part 3 - Security Group & Network ACL ( NACL ) with Diagrams & Demos](https://www.youtube.com/watch?v=Ite0ila0ezM) <br>
 [AWS VPC NACL Tutorial | AWS Network Access Control List | AWS VPC Tutorial](https://www.youtube.com/watch?v=kHBddRzA5u0) <br>
 [8. AWS Security Groups & Network ACLs | AWS Practical Training](https://www.youtube.com/watch?v=Jm4oFSB6kHk) <br>
+[Criando uma NACL na AWS](https://www.youtube.com/watch?v=_lDZExuvUBk) <br>
 
 
 
