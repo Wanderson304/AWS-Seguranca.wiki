@@ -9,6 +9,7 @@
 [Gerador de Politica](https://awspolicygen.s3.amazonaws.com/policygen.html) <br>
 [Simulador de Politica](https://policysim.aws.amazon.com/home/index.jsp?#) <br>
 [Web Identity Federation Playground](https://web-identity-federation-playground.s3.amazonaws.com/index.html) <br>
+[Nunca use credenciais da AWS no seu código!](https://www.youtube.com/watch?v=8yGaKo4xkxc) - [[Muito importante]] <br>
 
 **Outros**
 
